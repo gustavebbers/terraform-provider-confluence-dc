@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v0.4.0
+
 - Added: new `confluencedc_group_member` resource for adding a single
   existing user to a group (non-authoritative: other members are left
   untouched). Uses `PUT`/`DELETE /rest/api/user/{username}/group/{groupName}`
