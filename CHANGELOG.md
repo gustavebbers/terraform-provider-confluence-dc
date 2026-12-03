@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Added: new `confluencedc_group_member` resource for adding a single
+  existing user to a group (non-authoritative: other members are left
+  untouched). Uses `PUT`/`DELETE /rest/api/user/{username}/group/{groupName}`
+  and `GET /rest/api/user/memberof`, falling back to the legacy JSON-RPC
+  methods `addUserToGroup`/`removeUserFromGroup`/`getUserGroups` on
+  instances that lack those REST endpoints. Import with
+  `<group_name>/<username>`.
+
 ## v0.3.1
 
 - Docs: the `confluencedc_global_permission` example now uses a generic

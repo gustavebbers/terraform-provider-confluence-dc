@@ -162,6 +162,7 @@ func (p *confluenceDCProvider) Resources(_ context.Context) []func() resource.Re
 		NewGroupResource,
 		NewSpacePermissionResource,
 		NewGlobalPermissionResource,
+		NewGroupMemberResource,
 	}
 }
 
