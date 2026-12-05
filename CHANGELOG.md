@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v0.5.0
+
 - Added: new `confluencedc_webhook` resource for registering a webhook
   (Confluence 7.7+, administrator credentials). Uses `POST /rest/api/webhooks`
   and `GET`/`PUT`/`DELETE /rest/api/webhooks/{id}`. The optional `secret` is
