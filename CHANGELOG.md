@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Added: new `confluencedc_webhook` resource for registering a webhook
+  (Confluence 7.7+, administrator credentials). Uses `POST /rest/api/webhooks`
+  and `GET`/`PUT`/`DELETE /rest/api/webhooks/{id}`. The optional `secret` is
+  sensitive and kept in state only, because Confluence never returns it: changes
+  made to it outside Terraform are not detected. Event names are passed through
+  as given and checked by Confluence. Import with the numeric webhook ID.
+
 ## v0.4.0
 
 - Added: new `confluencedc_group_member` resource for adding a single

@@ -163,6 +163,7 @@ func (p *confluenceDCProvider) Resources(_ context.Context) []func() resource.Re
 		NewSpacePermissionResource,
 		NewGlobalPermissionResource,
 		NewGroupMemberResource,
+		NewWebhookResource,
 	}
 }
 
